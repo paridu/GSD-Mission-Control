@@ -1,0 +1,8 @@
+{
+  "name": "GSD Mission Control",
+  "description": "A professional-grade dashboard for managing AI-driven development projects using the Get Shit Done (GSD) meta-prompting workflow.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
